@@ -1,6 +1,4 @@
 # Darya_Sosina
-import sender_stand_request
-import data
 
 def test_get_order_by_track():
 # Шаг 1. Выполнить запрос на создание заказа.
