@@ -1,4 +1,4 @@
-URL_SERVICE = "https://2d820702-fe29-48ee-a33f-2374d4bd076b.serverhub.praktikum-services.ru/"
+URL_SERVICE = "https://8b96cbd4-3d9e-4b99-85e3-03c3721134b3.serverhub.praktikum-services.ru/"
 
 # DOC_PATH содержит путь к документации веб-сервиса.
 DOC_PATH = "/docs/"
